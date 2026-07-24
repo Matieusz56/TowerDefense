@@ -1,0 +1,648 @@
+<?xml version='1.0' encoding='utf-8'?>
+<game_history>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:33.161974">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2556103034048</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:33.162996">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_id>2556103034048</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:00:33.408671">
+    <enemy_id>2556103034048</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>30</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:34.175191">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2556103034048</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:34.177192">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_id>2556103034048</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:00:34.423015">
+    <enemy_id>2556103034048</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>10</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:35.162015">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2556103034048</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:35.165006">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_id>2556103034048</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:00:35.383194">
+    <enemy_id>2556103034048</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>-10</remaining_hp>
+  </event>
+  <event type="enemy_defeated" timestamp="2025-04-04T20:00:35.387185">
+    <enemy_type>BasicEnemy</enemy_type>
+    <reward>20</reward>
+    <coins>20</coins>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:37.177399">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2556103033760</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:37.180423">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_id>2556103033760</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:00:37.393886">
+    <enemy_id>2556103033760</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>80</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:38.175322">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2556103033760</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:38.178345">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_id>2556103033760</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:00:38.393329">
+    <enemy_id>2556103033760</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>60</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:39.177126">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2556103033760</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:39.180154">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_id>2556103033760</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:00:39.395643">
+    <enemy_id>2556103033760</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>40</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:00:40.176249">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2556103034480</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2556103033760</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:06.883917">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2022125930096</target_id>
+    <damage>20</damage>
+    <position>(40.0, 360.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:06.883917">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_id>2022125930096</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:02:07.229992">
+    <enemy_id>2022125930096</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>10</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:07.883244">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2022125930096</target_id>
+    <damage>20</damage>
+    <position>(40.0, 360.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:07.884241">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_id>2022125930096</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:02:08.170928">
+    <enemy_id>2022125930096</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>-10</remaining_hp>
+  </event>
+  <event type="enemy_defeated" timestamp="2025-04-04T20:02:08.173918">
+    <enemy_type>BasicEnemy</enemy_type>
+    <reward>20</reward>
+    <coins>30</coins>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:10.877564">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_type>FastEnemy</target_type>
+    <target_id>2022125930672</target_id>
+    <damage>20</damage>
+    <position>(40.0, 360.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:10.878561">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_id>2022125930672</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:02:11.565723">
+    <enemy_id>2022125930672</enemy_id>
+    <enemy_type>FastEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>10</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:11.882875">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_type>FastEnemy</target_type>
+    <target_id>2022125930672</target_id>
+    <damage>20</damage>
+    <position>(40.0, 360.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:02:11.883873">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2022125929808</tower_id>
+    <target_id>2022125930672</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:02:12.159138">
+    <enemy_id>2022125930672</enemy_id>
+    <enemy_type>FastEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>-10</remaining_hp>
+  </event>
+  <event type="enemy_defeated" timestamp="2025-04-04T20:02:12.160133">
+    <enemy_type>FastEnemy</enemy_type>
+    <reward>10</reward>
+    <coins>40</coins>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:05:18.847254">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2395740964896</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2395740964608</target_id>
+    <damage>20</damage>
+    <position>(80.0, 320.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:05:18.849278">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2395740964896</tower_id>
+    <target_id>2395740964608</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:05:19.048884">
+    <enemy_id>2395740964608</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>80</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:05:19.844274">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2395740964896</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2395740964608</target_id>
+    <damage>20</damage>
+    <position>(80.0, 320.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:05:19.847275">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2395740964896</tower_id>
+    <target_id>2395740964608</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:05:20.051422">
+    <enemy_id>2395740964608</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>60</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:05:20.838698">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2395740964896</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2395740964608</target_id>
+    <damage>20</damage>
+    <position>(80.0, 320.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:05:20.841659">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2395740964896</tower_id>
+    <target_id>2395740964608</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:05:21.056826">
+    <enemy_id>2395740964608</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>40</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:05:21.836578">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2395740964896</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2395740964608</target_id>
+    <damage>20</damage>
+    <position>(80.0, 320.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:26.179066">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>1884760377952</tower_id>
+    <target_id>1884760378384</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:26.302008">
+    <enemy_id>1884760378384</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>60</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:27.181566">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>1884760377952</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>1884760378384</target_id>
+    <damage>20</damage>
+    <position>(40.0, 280.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:27.182562">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>1884760377952</tower_id>
+    <target_id>1884760378384</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:27.332823">
+    <enemy_id>1884760378384</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>40</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:28.174684">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>1884760377952</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>1884760378384</target_id>
+    <damage>20</damage>
+    <position>(40.0, 280.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:28.175681">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>1884760377952</tower_id>
+    <target_id>1884760378384</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:28.394117">
+    <enemy_id>1884760378384</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>20</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:53.216392">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:53.217389">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:53.464728">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>45</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:53.718410">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:53.718410">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:53.892552">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>40</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:54.205198">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:54.206195">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:54.366041">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>35</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:54.710622">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:54.714579">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:54.808048">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>30</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:55.205619">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:55.206617">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:55.300372">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>25</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:55.713884">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:55.715880">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:55.798897">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>20</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:56.232477">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:56.234517">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:56.316917">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>15</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:56.721433">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:56.723427">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:56.849962">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>10</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:57.225985">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:57.229019">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:57.414064">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>5</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:57.729212">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>BasicEnemy</target_type>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:57.730208">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334736</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:57.944688">
+    <enemy_id>2105649334736</enemy_id>
+    <enemy_type>BasicEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>0</remaining_hp>
+  </event>
+  <event type="enemy_defeated" timestamp="2025-04-04T20:23:57.953665">
+    <enemy_type>BasicEnemy</enemy_type>
+    <reward>20</reward>
+    <coins>45</coins>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:58.726943">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>FastEnemy</target_type>
+    <target_id>2105649334592</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:58.730933">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334592</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:58.817844">
+    <enemy_id>2105649334592</enemy_id>
+    <enemy_type>FastEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>25</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:59.222731">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>FastEnemy</target_type>
+    <target_id>2105649334592</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:59.224724">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334592</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:59.316099">
+    <enemy_id>2105649334592</enemy_id>
+    <enemy_type>FastEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>20</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:59.721197">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_type>FastEnemy</target_type>
+    <target_id>2105649334592</target_id>
+    <damage>5</damage>
+    <position>(40.0, 80.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:23:59.723192">
+    <tower_type>FastTower</tower_type>
+    <tower_id>2105649335168</tower_id>
+    <target_id>2105649334592</target_id>
+    <damage>5</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:23:59.878230">
+    <enemy_id>2105649334592</enemy_id>
+    <enemy_type>FastEnemy</enemy_type>
+    <damage>5</damage>
+    <remaining_hp>15</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:37:55.473399">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2032156831184</tower_id>
+    <target_id>2032156830752</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:37:55.599209">
+    <enemy_id>2032156830752</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>20</remaining_hp>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:37:56.486752">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2032156831184</tower_id>
+    <target_type>TankEnemy</target_type>
+    <target_id>2032156830752</target_id>
+    <damage>20</damage>
+    <position>(80.0, 240.0)</position>
+  </event>
+  <event type="tower_attack" timestamp="2025-04-04T20:37:56.487749">
+    <tower_type>BasicTower</tower_type>
+    <tower_id>2032156831184</tower_id>
+    <target_id>2032156830752</target_id>
+    <damage>20</damage>
+  </event>
+  <event type="enemy_damaged" timestamp="2025-04-04T20:37:56.648334">
+    <enemy_id>2032156830752</enemy_id>
+    <enemy_type>TankEnemy</enemy_type>
+    <damage>20</damage>
+    <remaining_hp>0</remaining_hp>
+  </event>
+  <event type="enemy_defeated" timestamp="2025-04-04T20:37:56.650325">
+    <enemy_type>TankEnemy</enemy_type>
+    <reward>30</reward>
+    <coins>30</coins>
+  </event>
+</game_history>

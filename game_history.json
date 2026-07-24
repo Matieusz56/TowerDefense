@@ -1,0 +1,293 @@
+[
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:00:40.178247",
+        "tower_type": "BasicTower",
+        "tower_id": 2556103034480,
+        "target_id": 2556103033760,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:00:40.426231",
+        "enemy_id": 2556103033760,
+        "enemy_type": "TankEnemy",
+        "damage": 20,
+        "remaining_hp": 20
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:00:41.177508",
+        "tower_type": "BasicTower",
+        "tower_id": 2556103034480,
+        "target_type": "TankEnemy",
+        "target_id": 2556103033760,
+        "damage": 20,
+        "position": [
+            80.0,
+            240.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:00:41.180499",
+        "tower_type": "BasicTower",
+        "tower_id": 2556103034480,
+        "target_id": 2556103033760,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:00:41.454763",
+        "enemy_id": 2556103033760,
+        "enemy_type": "TankEnemy",
+        "damage": 20,
+        "remaining_hp": 0
+    },
+    {
+        "type": "enemy_defeated",
+        "timestamp": "2025-04-04T20:00:41.455760",
+        "enemy_type": "TankEnemy",
+        "reward": 30,
+        "coins": 50
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:00:43.174135",
+        "tower_type": "BasicTower",
+        "tower_id": 2556103034480,
+        "target_type": "TankEnemy",
+        "target_id": 2556103034192,
+        "damage": 20,
+        "position": [
+            80.0,
+            240.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:00:43.175104",
+        "tower_type": "BasicTower",
+        "tower_id": 2556103034480,
+        "target_id": 2556103034192,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:00:43.392155",
+        "enemy_id": 2556103034192,
+        "enemy_type": "TankEnemy",
+        "damage": 20,
+        "remaining_hp": 80
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:00:44.179816",
+        "tower_type": "BasicTower",
+        "tower_id": 2556103034480,
+        "target_type": "TankEnemy",
+        "target_id": 2556103034192,
+        "damage": 20,
+        "position": [
+            80.0,
+            240.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:00:44.180813",
+        "tower_type": "BasicTower",
+        "tower_id": 2556103034480,
+        "target_id": 2556103034192,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:00:44.396240",
+        "enemy_id": 2556103034192,
+        "enemy_type": "TankEnemy",
+        "damage": 20,
+        "remaining_hp": 60
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:02:00.885179",
+        "tower_type": "BasicTower",
+        "tower_id": 2022125929808,
+        "target_type": "FastEnemy",
+        "target_id": 2022125929376,
+        "damage": 20,
+        "position": [
+            40.0,
+            360.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:02:00.886204",
+        "tower_type": "BasicTower",
+        "tower_id": 2022125929808,
+        "target_id": 2022125929376,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:02:01.229258",
+        "enemy_id": 2022125929376,
+        "enemy_type": "FastEnemy",
+        "damage": 20,
+        "remaining_hp": 10
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:02:01.876527",
+        "tower_type": "BasicTower",
+        "tower_id": 2022125929808,
+        "target_type": "FastEnemy",
+        "target_id": 2022125929376,
+        "damage": 20,
+        "position": [
+            40.0,
+            360.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:02:01.876527",
+        "tower_type": "BasicTower",
+        "tower_id": 2022125929808,
+        "target_id": 2022125929376,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:02:02.177721",
+        "enemy_id": 2022125929376,
+        "enemy_type": "FastEnemy",
+        "damage": 20,
+        "remaining_hp": -10
+    },
+    {
+        "type": "enemy_defeated",
+        "timestamp": "2025-04-04T20:02:02.178719",
+        "enemy_type": "FastEnemy",
+        "reward": 10,
+        "coins": 10
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:02:05.883052",
+        "tower_type": "BasicTower",
+        "tower_id": 2022125929808,
+        "target_type": "BasicEnemy",
+        "target_id": 2022125930096,
+        "damage": 20,
+        "position": [
+            40.0,
+            360.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:02:05.884049",
+        "tower_type": "BasicTower",
+        "tower_id": 2022125929808,
+        "target_id": 2022125930096,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:02:06.330415",
+        "enemy_id": 2022125930096,
+        "enemy_type": "BasicEnemy",
+        "damage": 20,
+        "remaining_hp": 30
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:37:58.487775",
+        "tower_type": "BasicTower",
+        "tower_id": 2032156831184,
+        "target_type": "TankEnemy",
+        "target_id": 2032156831616,
+        "damage": 20,
+        "position": [
+            80.0,
+            240.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:37:58.488772",
+        "tower_type": "BasicTower",
+        "tower_id": 2032156831184,
+        "target_id": 2032156831616,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:37:58.677980",
+        "enemy_id": 2032156831616,
+        "enemy_type": "TankEnemy",
+        "damage": 20,
+        "remaining_hp": 80
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:37:59.489998",
+        "tower_type": "BasicTower",
+        "tower_id": 2032156831184,
+        "target_type": "TankEnemy",
+        "target_id": 2032156831616,
+        "damage": 20,
+        "position": [
+            80.0,
+            240.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:37:59.492990",
+        "tower_type": "BasicTower",
+        "tower_id": 2032156831184,
+        "target_id": 2032156831616,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:37:59.646557",
+        "enemy_id": 2032156831616,
+        "enemy_type": "TankEnemy",
+        "damage": 20,
+        "remaining_hp": 60
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:38:00.487226",
+        "tower_type": "BasicTower",
+        "tower_id": 2032156831184,
+        "target_type": "TankEnemy",
+        "target_id": 2032156831616,
+        "damage": 20,
+        "position": [
+            80.0,
+            240.0
+        ]
+    },
+    {
+        "type": "tower_attack",
+        "timestamp": "2025-04-04T20:38:00.488209",
+        "tower_type": "BasicTower",
+        "tower_id": 2032156831184,
+        "target_id": 2032156831616,
+        "damage": 20
+    },
+    {
+        "type": "enemy_damaged",
+        "timestamp": "2025-04-04T20:38:00.622493",
+        "enemy_id": 2032156831616,
+        "enemy_type": "TankEnemy",
+        "damage": 20,
+        "remaining_hp": 40
+    }
+]

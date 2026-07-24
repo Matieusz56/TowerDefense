@@ -1,0 +1,25 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file>images/tower.png</file>
+        <file>images/tower_upgraded.png</file>
+        <file>images/fast_tower.png</file>
+        <file>images/heavy_tower.png</file>
+        <file>images/fast_enemy.png</file>
+        <file>images/tank_enemy.png</file>
+        <file>images/enemy.png</file>
+        <file>images/background.png</file>
+        <file>images/path_straight_horizontal.png</file>
+        <file>images/path_straight_vertical.png</file>
+        <file>images/path_turn_right.png</file>
+        <file>images/path_turn_left.png</file>
+        <file>images/path_down_left.png</file>
+        <file>images/path_down_right.png</file>
+        <file>images/castle.png</file>
+        <file>images/forest.png</file>
+        <file>images/mountain.png</file>
+        <file>images/bullet.png</file>
+        <file>images/fast_tower_upgraded.png</file>
+        <file>images/heavy_tower_upgraded.png</file>
+    </qresource>
+</RCC>
